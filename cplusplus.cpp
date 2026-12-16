@@ -1543,42 +1543,141 @@ dhanyawad*/
 //     return 0;
 // }
 
-#include <bits/stdc++.h>
-using namespace std;
+// #include <bits/stdc++.h>
+// using namespace std;
 
-int main(){
-    int arr[6] = {1,2,3,5,6,7};
-    int low= 0;
-    int high = 5;
-    int target = 4;
+// int main(){
+//     int arr[6] = {1,2,3,5,6,7};
+//     int low= 0;
+//     int high = 5;
+//     int target = 4;
 
-    int answer =0;
+//     int answer =0;
 
-    bool found = false;
-    // int mid = (low+high)/2;
+//     bool found = false;
+//     // int mid = (low+high)/2;
 
-    while(low<=high){
-        int mid = (low+high)/2;
+//     while(low<=high){
+//         int mid = (low+high)/2;
 
 
-        if(arr[mid]==target){
-            answer=mid;
-            found= true;
-            high= mid-1;
-        }
-        else if(arr[mid]<target){
-            low = mid+1;
-        }
-        else{
-            high = mid-1;
-        }
-    }    
-    if(found){
-        cout<<"the index is : "<<answer;
-    }
-    else{
-        cout<<"insert in : "<<low;
-    }
+//         if(arr[mid]==target){
+//             answer=mid;
+//             found= true;
+//             high= mid-1;
+//         }
+//         else if(arr[mid]<target){
+//             low = mid+1;
+//         }
+//         else{
+//             high = mid-1;
+//         }
+//     }    
+//     if(found){
+//         cout<<"the index is : "<<answer;
+//     }
+//     else{
+//         cout<<"insert in : "<<low;
+//     }
 
-    return 0;
-}
+//     return 0;
+// }
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main (){
+//     int arr[8]={1,2,3,3,3,3,3,4};
+//     int target = 5;
+//     int low = 0;
+//     int high = 7;
+//     int answer = 0;
+//     int first_index =0 ;
+//     int last_index = 0;
+//     bool found = false;
+//     bool foundd = false;
+
+//     while(low<=high){
+//         int mid = (low+high)/2;
+
+//         if(arr[mid]==target){
+//             answer = mid;
+//             found = true; 
+//             high = mid-1;
+//         }
+//         else if(arr[mid]<target){
+//             low=mid+1;
+//         }
+//         else{
+//             high= mid-1;
+//         }
+//         first_index = answer;
+//     }
+//     low = 0;
+//     high = 7;
+//     while(low<=high){
+//         int mid =(low+high)/2;
+
+//         if(arr[mid]==target){
+//             answer = mid;
+//             foundd=true;
+//             low=mid+1;
+//         }
+//         else if(arr[mid]<target){
+//             low=mid+1;
+//         }
+//         else{
+//             high = mid-1;
+//         }
+//         last_index = answer;
+    
+//     }
+//     if(found){
+//         cout<<"the first occurence is on : "<<first_index<<endl;
+//         if(foundd){
+//             cout<<"the last occurence is on : "<<last_index;
+//         }
+//     }
+//     else{
+//         cout<<"there is no occurence of "<<target;
+//     }
+//     return 0;
+
+// }
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main (){
+//     int arr[7]={10,20,30,40,50,60,70};
+//     int target =0;
+//     cin>>target;
+//     int high = 6;
+//     int low = 0;
+//     int floor = -1;
+//     int ceil = -1;
+
+
+//     while(low <= high ){
+//         int mid = (low+high)/2;
+
+//         if (arr[mid]==target){
+            
+//             floor = mid;
+//             ceil = mid;
+//             break;
+//         }
+//         else if(arr[mid]<target){
+//             floor = mid ;
+//             low= mid+1;
+//         } 
+//         else {
+//             ceil = mid;
+
+//             high = mid-1;
+//         }
+//     }
+//     cout << "floor is = " << (floor != -1 ? arr[floor] : -1) << endl;
+//     cout << "ceiling is = " << (ceil != -1 ? arr[ceil] : -1) << endl;
+//     return 0;
+// }
