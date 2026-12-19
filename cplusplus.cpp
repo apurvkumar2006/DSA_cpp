@@ -1681,3 +1681,29 @@ dhanyawad*/
 //     cout << "ceiling is = " << (ceil != -1 ? arr[ceil] : -1) << endl;
 //     return 0;
 // }
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     int arr[8]={1,2,3,4,12,9,7,6};
+//     int high = 7;
+//     int low = 0 ;
+
+//     bool found = false;
+
+//     while(low<high){
+//         int mid = (low+high)/2;
+
+//         if(arr[mid]<arr[mid+1]){
+//             low= mid+1;
+//         }
+//         else {
+//             high = mid;
+//         }
+//     }
+//     cout<<"highest is "<<arr[low]<<endl;
+//     cout<<"highest is at index "<<low;
+//     return 0;
+// }
